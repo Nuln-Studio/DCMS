@@ -1,0 +1,44 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "dcms"
+version = "1.0.0"
+description = "DCMS: Dynamic Context Module Scheduler, a dynamic module weight scheduling system based on dual LLMs."
+readme = "README.md"
+license = {text = "LicenseRef-MITNC-1.0"}
+authors = [
+    {name = "Nuln Studio", email = "nuln_studio0707@163.com"}
+]
+requires-python = ">=3.8"
+dependencies = [
+    "pydantic>=2.0",
+    "openai>=1.0.0"
+]
+
+[project.optional-dependencies]
+tiktoken = ["tiktoken"]
+redis = ["redis>=4.0"]
+dev = [
+    "pytest",
+    "pytest-asyncio",
+    "redis>=4.0"
+]
+
+[project.urls]
+Homepage = "https://github.com/Nuln-Studio/DCMS"
+Repository = "https://github.com/Nuln-Studio/DCMS"
+Issues = "https://github.com/Nuln-Studio/DCMS/issues"
+
+[tool.hatch.build.targets.sdist]
+include = ["/dcms"]
+exclude = [
+    "/dcms/test/",
+    "/conftest.py",
+    "/TEST_REPORT.txt",
+    "/test_*.py"
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["dcms"]

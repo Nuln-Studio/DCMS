@@ -1,0 +1,28 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.idea/
+.vscode/
+
+# 本地密钥与草稿
+paper/.deepseek_key
+paper/_sec6.py
+paper/eval_result_v1.json
+paper/eval_result_smoke.json
+paper/eval_summary.md
+
+# 历史测试报告与旧版稿件
+test/TEST_REPORT_*.txt
+回归接续的断崖.docx
+
+# 非本项目的本地残留
+RetainTalk.ico
+RetainTalk架构设计-修订精炼版.md
+webui.py
+ui/
+py-core/
+1.png
+测试结果 -.xml
